@@ -1,0 +1,5 @@
+{
+  "name": "實驗室檢查清單平台",
+  "description": "專業的實驗室安全檢查與管理系統，按區域追蹤每日檢查任務，維持實驗室安全標準。",
+  "requestFramePermissions": []
+}
